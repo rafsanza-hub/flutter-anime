@@ -1,16 +1,36 @@
-# flutter_anime
+# Flutter Anime Streaming App 🎬  
 
-A new Flutter project.
+A Flutter-based anime streaming app featuring seamless video streaming, user history tracking, Google authentication, and adjustable video resolution.
 
-## Getting Started
+___
 
-This project is a starting point for a Flutter application.
+## **Features**  
+- 📺 **Stream Anime Episodes:**  
+  Watch your favorite anime episodes with a smooth streaming experience.
 
-A few resources to get you started if this is your first Flutter project:
+- 🕒 **Watch History:**  
+  Keep track of episodes you've watched with an automatic history log.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- 🔑 **Google Authentication:**  
+  Securely log in using your Google account.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- ⚙️ **Adjustable Video Resolution:**  
+  Switch between different video resolutions (e.g., 360p, 720p, 1080p) based on your preference or network speed.
+
+---
+
+
+## **Screenshots**  
+
+|      |                       |                    |  
+|------------------------------------------|-------------------------------------------|-------------------------------------------|  
+| ![Screenshot_1742898024](https://github.com/user-attachments/assets/3181999f-e475-4cf4-9392-881015e26462) |  ![Screenshot_1742899345](https://github.com/user-attachments/assets/c1048d0b-a0b0-4f36-8f57-1cbf48a92cb3) |  ![Screenshot_1742902728](https://github.com/user-attachments/assets/6ab7c252-fc38-4ca8-992e-b52ae467ebd3) | 
+| ![Screenshot_1742899397](https://github.com/user-attachments/assets/a7074509-c31b-426a-943f-500c991b8c65) | ![Screenshot_1742899417](https://github.com/user-attachments/assets/3eaac3e9-de87-4fd1-9fce-cc6784376fe0) |
+
+---
+
+## **How to Run This App Locally**  
+
+1. **Clone the repository:**  
+   ```bash
+   git clone https://github.com/rafsanza-hub/flutter-anime.git
